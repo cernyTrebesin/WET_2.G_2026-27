@@ -1,0 +1,34 @@
+p{
+    color: orange;
+}
+
+#ahoj{
+    background-color: aqua;
+    text-align: right;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    font-weight: bolder;
+}   
+
+.trida{
+    background-color: black;
+
+    border-style: solid;
+    border-color: rgb(239, 48, 150);
+    border-width: 5px;
+    /*border-radius: 100%;*/
+    border-top-color: green;
+    border-bottom-style: dotted;
+    border-top-left-radius: 100%;
+}
+
+body{
+    /*background: linear-gradient(to left, red, yellow);*/
+    background-image: url("obr.webp");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+
